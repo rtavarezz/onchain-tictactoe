@@ -1,0 +1,25 @@
+{
+  "name": "onchain-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node demo.js",
+    "deploy:sepolia": "forge script script/DeployTicTacToe.s.sol --rpc-url https://ethereum-sepolia-rpc.publicnode.com --broadcast --private-key $PRIVATE_KEY --verify --etherscan-api-key $ETHERSCAN_API_KEY",
+    "build": "forge build",
+    "test": "forge test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "@predicate/contracts": "^1.0.10",
+    "axios": "^1.6.0",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0"
+  },
+  "directories": {
+    "lib": "lib"
+  },
+  "description": "TicTacToe game with Predicate compliance integration"
+}
